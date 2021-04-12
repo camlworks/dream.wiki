@@ -17,3 +17,7 @@
 - [webmachine](https://github.com/inhabitedtype/ocaml-webmachine)
 - [OCaml on Ice](https://github.com/roddyyaga/ocoi)
 - [HttpKit](https://github.com/ostera/httpkit)
+
+## Potential recommendations
+
+- [ppx_graphql](https://github.com/andreas/ppx_graphql)
