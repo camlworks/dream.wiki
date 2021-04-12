@@ -22,3 +22,4 @@
 
 - [ppx_graphql](https://github.com/andreas/ppx_graphql)
 - [graphql-ppx](https://graphql-ppx.com/docs/graphql-extension-point/)
+- [ocaml-subscriptions-transport-ws](https://github.com/anmonteiro/ocaml-subscriptions-transport-ws]
