@@ -21,3 +21,4 @@
 ## Potential recommendations
 
 - [ppx_graphql](https://github.com/andreas/ppx_graphql)
+- [graphql-ppx](https://graphql-ppx.com/docs/graphql-extension-point/)
