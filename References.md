@@ -13,7 +13,7 @@
 - [Morph](https://github.com/reason-native-web/morph)
 - [Sihl](https://github.com/oxidizing/sihl)
 - [Ocsigen](https://ocsigen.org/home/intro.html)
-- [ReWeb](https://github.com/yawaramin/re-web/tree/main/ReWeb)
+- [ReWeb](https://github.com/yawaramin/re-web)
 - [webmachine](https://github.com/inhabitedtype/ocaml-webmachine)
 - [OCaml on Ice](https://github.com/roddyyaga/ocoi)
 - [HttpKit](https://github.com/ostera/httpkit)
