@@ -39,3 +39,4 @@
   - http://rgrinberg.com/posts/ocaml-json-benchmark/
   - https://github.com/inhabitedtype/jsonaf
   - https://circe.github.io/circe/cursors.html
+  - `Dream.graphiql ~default_query` escaping.
