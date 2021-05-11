@@ -23,3 +23,19 @@
 - [ppx_graphql](https://github.com/andreas/ppx_graphql)
 - [graphql-ppx](https://graphql-ppx.com/docs/graphql-extension-point/)
 - [ocaml-subscriptions-transport-ws](https://github.com/anmonteiro/ocaml-subscriptions-transport-ws]
+
+## Other links
+
+- [furl](https://github.com/Drup/furl)
+- [resto](https://gitlab.com/nomadic-labs/resto)
+- W3C logs or other formats
+  - https://owasp.org/www-community/OWASP_Application_Security_FAQ
+  - https://docs.rs/tracing/0.1.25/tracing/
+  - https://www.youtube.com/watch?v=JjItsfqFIdo
+  - https://grafana.com/blog/2019/10/21/whats-next-for-observability/
+  - http://roscidus.com/blog/blog/2014/10/27/visualising-an-asynchronous-monad/
+  - https://mirage.github.io/ocaml-git/mimic/index.html
+- AJAX
+  - http://rgrinberg.com/posts/ocaml-json-benchmark/
+  - https://github.com/inhabitedtype/jsonaf
+  - https://circe.github.io/circe/cursors.html
