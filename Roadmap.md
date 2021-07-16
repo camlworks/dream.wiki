@@ -1,6 +1,6 @@
 # Web Roadmap
 
-Lists needed improvements to Dream and the OCaml ecosystem for OCaml to be pratically useful for Web programming.
+Lists needed improvements to Dream and the OCaml ecosystem for OCaml to be practically useful for Web programming.
 
 ## Authentication
 
