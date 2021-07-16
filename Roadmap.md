@@ -32,3 +32,16 @@ Today's websites use password login, social login, and two-factor authentication
 - ✔️ HTTPS itself is well-supported in OCaml.
 - ✔️ Practical use of HTTPS by small-to-medium groups requires Let's Encrypt, implemented by [ocaml-letsencrypt](https://github.com/mmaker/ocaml-letsencrypt).
 - ❌ ocaml-letencrypt needs to be adapted to Dream and made easy to use.
+
+## SQL access
+
+- ✔️ [Caqti](https://github.com/paurkedal/ocaml-caqti) is a common interface for accessing SQLite, PostgreSQL, and MariaDB.
+- ❌ There is no ready migration option. People on Discord are using [gomigrate](https://github.com/golang-migrate/migrate).
+  - ✔️ Antonio has a [gist](https://gist.github.com/anmonteiro/f2e15d60843ef86178ae864608f8f5b6) with some migration code.
+- ❌ Caqti does not [report detailed errors](https://github.com/paurkedal/ocaml-caqti/issues/72) from database drivers.
+- ❌ Caqti appears to lack a [transaction wrapper](https://github.com/aantron/dream/issues/133).
+- ❌ Caqti does not have a published manual, or neat API. It is necessary to convoluted functors spread across several `.mli` files.
+- ❌ We need to find a link to how to write portable SQL (for those who want to do that).
+- ❌ Direct use of Caqti involves a lot of boilerplate. Is there a way to reduce that without PPX?
+- ❌ The Caqti Dream integration creates its own connection pool. Allow taking a connection pool created by the user.
+- ❌ Study [PG'OCaml](https://github.com/darioteixeira/pgocaml) and F#'s [Npgsql](https://github.com/Zaid-Ajaj/Npgsql.FSharp).
