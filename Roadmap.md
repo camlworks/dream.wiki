@@ -45,3 +45,11 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ Direct use of Caqti involves a lot of boilerplate. Is there a way to reduce that without PPX?
 - ❌ The Caqti Dream integration creates its own connection pool. Allow taking a connection pool created by the user.
 - ❌ Study [PG'OCaml](https://github.com/darioteixeira/pgocaml) and F#'s [Npgsql](https://github.com/Zaid-Ajaj/Npgsql.FSharp).
+
+## JSON and data handling
+
+- 👎 OCaml is really awkward at handling "just data," unlike Python and JS.
+  - ✔️ [Yojson](https://github.com/ocaml-community/yojson) does this to some extent, but has verbose combinators, and the types don't match JSON.
+  - ✔️ [ezjsonm](https://github.com/mirage/ezjsonm/blob/master/lib/ezjsonm.mli)'s types exactly match JSON, but it is based on a slow parser.
+- ❌ Create a library with types that match JSON exactly, has a fast parser, and short combinators or custom operators.
+- ❌ Port one of the deriving PPXs to it.
