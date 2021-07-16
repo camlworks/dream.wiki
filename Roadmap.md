@@ -56,7 +56,7 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ The Caqti Dream integration creates its own connection pool. Allow taking a connection pool created by the user.
 - ❌ Study [PG'OCaml](https://github.com/darioteixeira/pgocaml) and F#'s [Npgsql](https://github.com/Zaid-Ajaj/Npgsql.FSharp).
 
-## Client library
+## HTTP client
 
 - ❌ Dream needs a client library that uses the same request and response types.
 - ✔️ [Piaf](https://github.com/anmonteiro/piaf) uses the same underlying protocol stack, so is a good candidate for a dependency here.
@@ -64,3 +64,7 @@ Today's websites use password login, social login, and two-factor authentication
 ## Effects port
 
 - ❌ What will Dream look like with effects in the language?
+
+## Router
+
+- ❌ A lower [combinator layer](https://discord.com/channels/235176658175262720/859879512061902908/862903134606721085) allowing partial validation during routing, perhaps even allowing composing handlers using a monad. See #122.
