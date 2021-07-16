@@ -58,6 +58,7 @@ Today's websites use password login, social login, and two-factor authentication
   - ✔️ There is [ppx_rapper](https://github.com/roddyyaga/ppx_rapper) &mdash; study it.
 - ❌ The Caqti Dream integration creates its own connection pool. Allow taking a connection pool created by the user.
 - ❌ Study [PG'OCaml](https://github.com/darioteixeira/pgocaml) and F#'s [Npgsql](https://github.com/Zaid-Ajaj/Npgsql.FSharp).
+- ❌ Consider some kind of schema checker to run at startup, perhaps part of the migration library.
 
 ## HTTP client
 
