@@ -110,6 +110,11 @@ Today's websites use password login, social login, and two-factor authentication
 
 ## Email
 
+- ✔️ Library for sending emails via SMTP [letters](https://github.com/oxidizing/letters/)
+- ✔️ Library for composing email [mrmime](https://opam.ocaml.org/packages/mrmime/)
+- ✔️ Library for validating email address (don't even try to do it with regex, it's really complex): [emile](https://github.com/dinosaure/emile)
+- ❌ Special handlers for common providers like Mailgun or Amazon SES, sending emails via http protocol.
+
 ## Templating
 
 ## Logging
