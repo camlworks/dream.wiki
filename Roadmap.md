@@ -4,6 +4,8 @@ Lists needed improvements to Dream and the OCaml ecosystem for OCaml to be pract
 
 ## Authentication
 
+Today's websites use password login, social login, and two-factor authentication.
+
 - ❌ Password login.
   - 👎 Currently, people have to [roll their own solutions](https://gist.github.com/thangngoc89/6e79bf44597476c5b3874a4fb4b38959).
   - ✔️ Argon2 is the recommended hash function for password storage these days. [ocaml-argon2](https://github.com/Khady/ocaml-argon2) binds to its C implementation.
