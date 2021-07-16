@@ -54,6 +54,8 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ Caqti does not have a published manual, or neat API. It is necessary to convoluted functors spread across several `.mli` files.
 - ❌ We need to find a link to how to write portable SQL (for those who want to do that).
 - ❌ Direct use of Caqti involves a lot of boilerplate. Is there a way to reduce that without PPX?
+- ❌ If a PPX can help with removing some lingering boilerplate, consider a non-intrustive optional PPX.
+  - ✔️ There is [ppx_rapper](https://github.com/roddyyaga/ppx_rapper) &mdash; study it.
 - ❌ The Caqti Dream integration creates its own connection pool. Allow taking a connection pool created by the user.
 - ❌ Study [PG'OCaml](https://github.com/darioteixeira/pgocaml) and F#'s [Npgsql](https://github.com/Zaid-Ajaj/Npgsql.FSharp).
 
