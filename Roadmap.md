@@ -31,7 +31,17 @@ Today's websites use password login, social login, and two-factor authentication
 
 - ✔️ HTTPS itself is well-supported in OCaml.
 - ✔️ Practical use of HTTPS by small-to-medium groups requires Let's Encrypt, implemented by [ocaml-letsencrypt](https://github.com/mmaker/ocaml-letsencrypt).
-- ❌ ocaml-letencrypt needs to be adapted to Dream and made easy to use.
+- ❌ ocaml-letencrypt needs to be adapted to Dream and made easy to use. This should use the ALPN challenge method.
+
+## JSON and data handling
+
+- 👎 OCaml is really awkward at handling "just data," unlike Python and JS.
+  - ✔️ [Yojson](https://github.com/ocaml-community/yojson) does this to some extent, but has verbose combinators, and the types don't match JSON.
+  - ✔️ [ezjsonm](https://github.com/mirage/ezjsonm/blob/master/lib/ezjsonm.mli)'s types exactly match JSON, but it is based on a slow parser.
+- ❌ Create a library with types that match JSON exactly, has a fast parser, and short combinators or custom operators.
+- ❌ Port one of the Deriving PPXs to it.
+- ❌ What should be done for form data?
+- ❌ Dynamically tagged data is very nice for automatically putting into SQL prepared statements. Look into this.
 
 ## SQL access
 
@@ -46,10 +56,11 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ The Caqti Dream integration creates its own connection pool. Allow taking a connection pool created by the user.
 - ❌ Study [PG'OCaml](https://github.com/darioteixeira/pgocaml) and F#'s [Npgsql](https://github.com/Zaid-Ajaj/Npgsql.FSharp).
 
-## JSON and data handling
+## Client library
 
-- 👎 OCaml is really awkward at handling "just data," unlike Python and JS.
-  - ✔️ [Yojson](https://github.com/ocaml-community/yojson) does this to some extent, but has verbose combinators, and the types don't match JSON.
-  - ✔️ [ezjsonm](https://github.com/mirage/ezjsonm/blob/master/lib/ezjsonm.mli)'s types exactly match JSON, but it is based on a slow parser.
-- ❌ Create a library with types that match JSON exactly, has a fast parser, and short combinators or custom operators.
-- ❌ Port one of the Deriving PPXs to it.
+- ❌ Dream needs a client library that uses the same request and response types.
+- ✔️ [Piaf](https://github.com/anmonteiro/piaf) uses the same underlying protocol stack, so is a good candidate for a dependency here.
+
+## Effects port
+
+- ❌ What will Dream look like with effects in the language?
