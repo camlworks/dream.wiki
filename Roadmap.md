@@ -38,6 +38,7 @@ Today's websites use password login, social login, and two-factor authentication
 - 👎 OCaml is really awkward at handling "just data," unlike Python and JS.
   - ✔️ [Yojson](https://github.com/ocaml-community/yojson) does this to some extent, but has verbose combinators, and the types don't match JSON.
   - ✔️ [ezjsonm](https://github.com/mirage/ezjsonm/blob/master/lib/ezjsonm.mli)'s types exactly match JSON, but it is based on a slow parser.
+- ❌ Study existing solutions in OCaml, F#, ReScript, Rust, Go.
 - ❌ Create a library with types that match JSON exactly, has a fast parser, and short combinators or custom operators.
 - ❌ Port one of the Deriving PPXs to it.
 - ❌ What should be done for form data?
