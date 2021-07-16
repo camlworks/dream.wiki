@@ -68,3 +68,45 @@ Today's websites use password login, social login, and two-factor authentication
 ## Router
 
 - ❌ A lower [combinator layer](https://discord.com/channels/235176658175262720/859879512061902908/862903134606721085) allowing partial validation during routing, perhaps even allowing composing handlers using a monad. See [#122](https://github.com/aantron/dream/issues/122).
+- ❌ Optimizations, such as a trie.
+
+## Regular expressions
+
+- ❌ A cache to skip an explicit compilation step.
+- ❌ Unicode support.
+- ❌ Pick a favorite syntax (PCRE2).
+
+## Testing
+
+- ❌ End-to-end testing.
+- ❌ See [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/).
+- ❌ WebSocket testing.
+
+## Caching & CDN
+
+- ❌ ETags.
+- ❌ Aid for Cache-control, asset hashing.
+
+## WebAsesmbly
+
+## Compilation to JS
+
+- ✔️ There are js_of_ocaml, Rescript, and Melange.
+
+## Upstreaming
+
+- ❌ All the vendored dependencies need to be upstreamed and/or released.
+
+## Internationalization
+
+## Cryptography
+
+## Deployment
+
+## Protocols
+
+## Email
+
+## Templating
+
+## Logging
