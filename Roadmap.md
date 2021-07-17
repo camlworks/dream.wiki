@@ -120,6 +120,8 @@ Today's websites use password login, social login, and two-factor authentication
 
 ## Logging
 
+- ❌ Experiment with log-anything.
+
 ## I/O rework
 
 - ❌ Very clearly figure out, for both streaming bodies and WebSockets, exactly where allocations are done on each write, where buffering occurs, etc.
