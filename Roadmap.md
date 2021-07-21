@@ -44,6 +44,7 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ Port one of the Deriving PPXs to it.
 - ❌ What should be done for form data?
 - ❌ Dynamically tagged data is very nice for automatically putting into SQL prepared statements. Look into this.
+- ❌ Consider implementing [JSON5](https://json5.org/) as an option.
 
 ## SQL access
 
