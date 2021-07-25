@@ -27,6 +27,9 @@ Today's websites use password login, social login, and two-factor authentication
   - ❌ Make sure the implementation has an API that matches an expected API for SMS and U2F 2FA.
   - ❌ Integrate TOTP with QR code generation, as commonly used on the Web.
 
+- References
+  - [Buffalo Auth Generator](https://github.com/gobuffalo/buffalo-auth)
+
 ## HTTPS
 
 - ✔️ HTTPS itself is well-supported in OCaml.
