@@ -65,6 +65,9 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ The Caqti Dream integration creates its own connection pool. Allow taking a connection pool created by the user.
 - ❌ Study [PG'OCaml](https://github.com/darioteixeira/pgocaml) and F#'s [Npgsql](https://github.com/Zaid-Ajaj/Npgsql.FSharp).
 - ❌ Consider some kind of schema checker to run at startup, perhaps part of the migration library.
+- ❌ Consider Ecto.
+  - https://hexdocs.pm/ecto/Ecto.Changeset.html
+  - https://medium.com/flatiron-labs/how-to-use-ecto-changeset-a745633eefda
 
 ## HTTP client
 
