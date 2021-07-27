@@ -24,6 +24,7 @@ Today's websites use password login, social login, and two-factor authentication
     - ✔️ [u2f](https://github.com/roburio/u2f) implements U2F, which requires specialized devices.
   - ✔️ [qrc](https://github.com/dbuenzli/qrc) implements QR code generation.
   - ❌ Implement TOTP, the most common 2FA method besides SMS.
+    - Appears to be done in https://github.com/marcoonroad/twostep. Evaluate it.
   - ❌ Make sure the implementation has an API that matches an expected API for SMS and U2F 2FA.
   - ❌ Integrate TOTP with QR code generation, as commonly used on the Web.
 
