@@ -131,6 +131,7 @@ Today's websites use password login, social login, and two-factor authentication
   - ❌ Local broker-less persistent.
   - ❌ RabbitMQ (can already be accessed by [amqp-client](https://github.com/andersfugmann/amqp-client)).
   - ❌ Amazon SQS ([aws-sqs](https://github.com/jsthomas/dream-email-example/blob/cd6a0633df9cd60850f4e952676a7b362d9a42ad/docker-compose.yml#L3-L7)).
+  - ❌ Optionally [Redis](https://redislabs.com/ebook/part-2-core-concepts/chapter-6-application-components-in-redis/6-4-task-queues/6-4-1-first-in-first-out-queues/).
 
 ## Templating
 
