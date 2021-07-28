@@ -19,6 +19,12 @@
 - [OCaml on Ice](https://github.com/roddyyaga/ocoi)
 - [HttpKit](https://github.com/ostera/httpkit)
 
+## Blogs
+
+- [How to send email from Dream](https://jsthomas.github.io/ocaml-email.html), Joseph Thomas.
+  - [Discuss](https://discuss.ocaml.org/t/how-to-send-email-from-dream/8201)
+  - [Issue](https://github.com/aantron/dream/issues/138)
+
 ## Potential recommendations
 
 - [ppx_graphql](https://github.com/andreas/ppx_graphql)
