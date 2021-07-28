@@ -24,6 +24,7 @@
 - [How to send email from Dream](https://jsthomas.github.io/ocaml-email.html), Joseph Thomas.
   - [Discuss](https://discuss.ocaml.org/t/how-to-send-email-from-dream/8201)
   - [Issue](https://github.com/aantron/dream/issues/138)
+- [Writing a REST API with Dream](https://jsthomas.github.io/ocaml-dream-api.html), Joseph Thomas.
 
 ## Potential recommendations
 
