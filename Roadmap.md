@@ -125,7 +125,12 @@ Today's websites use password login, social login, and two-factor authentication
 - ✔️ Library for composing email [mrmime](https://opam.ocaml.org/packages/mrmime/)
 - ✔️ Library for validating email address (don't even try to do it with regex, it's really complex): [emile](https://github.com/dinosaure/emile)
 - ❌ Special handlers for common providers like Mailgun or Amazon SES, sending emails via http protocol.
-- ❌ API access to email-sending services will benefit greatly from Dream having a Dream-friendly client library.
+  - ❌ API access to email-sending services will benefit greatly from Dream having a Dream-friendly client library.
+- ❌ Message queue back ends:
+  - ❌ In-memory.
+  - ❌ Local broker-less persistent.
+  - ❌ RabbitMQ (can already be accessed by [amqp-client](https://github.com/andersfugmann/amqp-client)).
+  - ❌ Amazon SQS ([aws-sqs](https://github.com/jsthomas/dream-email-example/blob/cd6a0633df9cd60850f4e952676a7b362d9a42ad/docker-compose.yml#L3-L7)).
 
 ## Templating
 
