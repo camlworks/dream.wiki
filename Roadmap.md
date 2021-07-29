@@ -138,6 +138,7 @@ Today's websites use password login, social login, and two-factor authentication
 ## Logging
 
 - ❌ Experiment with log-anything.
+- ❌ Look at [ezlogs](https://github.com/hcarty/ezlogs-cli).
 
 ## I/O rework
 
