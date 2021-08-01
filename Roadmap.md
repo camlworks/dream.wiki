@@ -17,6 +17,7 @@ Today's websites use password login, social login, and two-factor authentication
   - ✔️ [ocaml-oidc](https://github.com/ulrikstrid/ocaml-oidc) implements [OpenID Connect](https://en.wikipedia.org/wiki/OpenID), used by most social logins, such as Gmail.
     - ❌ We need to test actually connecting to the various social login providers and work out all the quirks.
   - ❌ Providers such as GitHub implement a bare OAuth2 login process. We need to factor OAuth2 out of [ocaml-oidc](https://github.com/ulrikstrid/ocaml-oidc).
+    - See [Map of OAuth 2.0 Specs](https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/).
   - ❌ Facebook has its own Facebook Connect. We need to implement this.
 
 - ❌ Two-factor authentication.
