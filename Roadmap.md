@@ -71,11 +71,7 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ Consider Ecto.
   - https://hexdocs.pm/ecto/Ecto.Changeset.html
   - https://medium.com/flatiron-labs/how-to-use-ecto-changeset-a745633eefda
-
-## HTTP client
-
-- ❌ Dream needs a client library that uses the same request and response types.
-- ✔️ [Piaf](https://github.com/anmonteiro/piaf) uses the same underlying protocol stack, so is a good candidate for a dependency here.
+- ❌ What does Caqti 1.7.0 offer?
 
 ## Effects port
 
@@ -107,7 +103,7 @@ Today's websites use password login, social login, and two-factor authentication
 
 ## Compilation to JS
 
-- ✔️ There are js_of_ocaml, Rescript, and Melange.
+- ❌ There are js_of_ocaml, Rescript, and Melange.
 
 ## Upstreaming
 
