@@ -30,6 +30,9 @@ Today's websites use password login, social login, and two-factor authentication
   - ❌ Make sure the implementation has an API that matches an expected API for SMS and U2F 2FA.
   - ❌ Integrate TOTP with QR code generation, as commonly used on the Web.
 
+- Other auth methods.
+  - WebAuthn?
+
 - References
   - [Buffalo Auth Generator](https://github.com/gobuffalo/buffalo-auth)
 
@@ -81,6 +84,7 @@ Today's websites use password login, social login, and two-factor authentication
 
 - ❌ A lower [combinator layer](https://discord.com/channels/235176658175262720/859879512061902908/862903134606721085) allowing partial validation during routing, perhaps even allowing composing handlers using a monad. See [#122](https://github.com/aantron/dream/issues/122).
 - ❌ Optimizations, such as a trie. Possible solution: [art](https://github.com/dinosaure/art)
+- ❌ Generate JSON schema from handlers/routes.
 
 ## Regular expressions
 
@@ -134,6 +138,9 @@ Today's websites use password login, social login, and two-factor authentication
   - ❌ Optionally [Redis](https://redislabs.com/ebook/part-2-core-concepts/chapter-6-application-components-in-redis/6-4-task-queues/6-4-1-first-in-first-out-queues/).
 
 ## Templating
+
+- ❌ Improved syntax highlighting of eml (being worked on at Tarides).
+- ❌ Full IntelliSense support in eml.
 
 ## Logging
 
