@@ -149,7 +149,7 @@ Today's websites use password login, social login, and two-factor authentication
 
 ## I/O rework
 
-- ❌ Very clearly figure out, for both streaming bodies and WebSockets, exactly where allocations are done on each write, where buffering occurs, etc.
-- ❌ Exactly how and to whom are errors reported?
-- ❌ Implement proper flow control to avoid filling internal buffers server-side or client-side.
+- ✔️ Very clearly figure out, for both streaming bodies and WebSockets, exactly where allocations are done on each write, where buffering occurs, etc.
+- ✔️ Exactly how and to whom are errors reported?
+- ✔️ Implement proper flow control to avoid filling internal buffers server-side or client-side.
 - ❌ Improve async detection of closed WebSockets.
