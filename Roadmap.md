@@ -103,7 +103,7 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ ETags.
 - ❌ Aid for Cache-control, asset hashing.
 
-## WebAsesmbly
+## WebAssembly
 
 ## Compilation to JS
 
