@@ -61,6 +61,7 @@ Today's websites use password login, social login, and two-factor authentication
 - ❌ There is no ready migration option. People on Discord are using [gomigrate](https://github.com/golang-migrate/migrate).
   - ✔️ Antonio has a [gist](https://gist.github.com/anmonteiro/f2e15d60843ef86178ae864608f8f5b6) with some migration code.
   - ✔️ Look at [ocoi](https://github.com/roddyyaga/ocoi).
+  - Look at [omigrate](https://github.com/tmattio/omigrate) 
 - ❌ Caqti does not [report detailed errors](https://github.com/paurkedal/ocaml-caqti/issues/72) from database drivers.
 - ❌ Caqti appears to lack a [transaction wrapper](https://github.com/aantron/dream/issues/133).
 - ❌ Caqti does not have a published manual, or neat API. It is necessary to convoluted functors spread across several `.mli` files.
