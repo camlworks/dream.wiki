@@ -18,6 +18,7 @@
 - [webmachine](https://github.com/inhabitedtype/ocaml-webmachine)
 - [OCaml on Ice](https://github.com/roddyyaga/ocoi)
 - [HttpKit](https://github.com/ostera/httpkit)
+- [Horned_worm](https://github.com/kkazuo/horned_worm)
 
 ## Blogs
 
