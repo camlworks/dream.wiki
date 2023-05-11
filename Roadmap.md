@@ -145,7 +145,7 @@ Today's websites use password login, social login, and two-factor authentication
 
 ## Logging
 
-- ❌ Experiment with log-anything.
+- ❌ Experiment with log-anything. https://discuss.ocaml.org/t/overview-of-libraries-for-showing-ocaml-values/12076
 - ❌ Look at [ezlogs](https://github.com/hcarty/ezlogs-cli).
 
 ## I/O rework
