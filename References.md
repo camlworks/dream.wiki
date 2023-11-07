@@ -19,6 +19,7 @@
 - [OCaml on Ice](https://github.com/roddyyaga/ocoi)
 - [HttpKit](https://github.com/ostera/httpkit)
 - [Horned_worm](https://github.com/kkazuo/horned_worm)
+- [Naboris](https://github.com/shawn-mcginty/naboris)
 
 ## Blogs
 
