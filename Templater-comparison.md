@@ -4,7 +4,7 @@
 | Data type | `string` | AST | AST | AST | AST |
 | Tag<br>balance | Unchecked | Yes<br>mlx | Yes<br>(OCaml) | Yes<br>(Markup.ml) | Yes<br>(OCaml) |
 | Validation | No | No **?** | Partial<br>(OCaml) | Partial<br>(OCaml,<br>Markup.ml) | No **?** |
-| Escaping | Content-<br>insensitive | Yes | Yes | Yes | Yes |
+| Escaping | Yes | Yes | Yes | Yes | Yes |
 | VSCode<br>support | No | No | Yes<br>(OCaml) | No | Yes<br>(OCaml) |
 | Dune<br>boilerplate | `dune-project` | `dune-project` | `dune` | `dune` | `dune` |
 | Learning<br>curve | Syntax<br>interaction | JSX quirks | Polymorphic<br>variants | Low **?** | Low **?** |
